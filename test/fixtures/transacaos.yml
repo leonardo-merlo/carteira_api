@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  valor: 9.99
+  tipo: MyString
+  status: MyString
+  conta_origem: one
+  conta_destino: one
+
+two:
+  valor: 9.99
+  tipo: MyString
+  status: MyString
+  conta_origem: two
+  conta_destino: two
